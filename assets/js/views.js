@@ -297,7 +297,7 @@
       <div class="video-wrap reveal"><video controls playsinline preload="metadata" poster="${d.video.poster}" src="${d.video.horizontal}"></video></div>
       <div class="video-wrap reveal" data-d=".08"><video controls playsinline preload="metadata" poster="${d.video.posterV}" src="${d.video.vertical}"></video></div>
     </div>
-    <p class="note" style="margin-top:14px;color:rgba(246,242,233,.6)">Vídeo em motion design produzido com as perspectivas oficiais (animação de imagens, não filmagem real). Versões 1920×1080 e 1080×1920 disponíveis na pasta <i>assets/video</i>.</p>`;
+    <p class="note" style="margin-top:14px;color:rgba(246,242,233,.6)">Vídeo em motion design com as perspectivas oficiais (animação de imagens, não filmagem real). Trilha sonora sintetizada, sem direitos de terceiros. Versões 1920×1080 e 1080×1920 disponíveis na pasta <i>assets/video</i>.</p>`;
   }
   App.videoHTML = videoHTML;
 
