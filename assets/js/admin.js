@@ -169,7 +169,7 @@
           <label class="small">Plantas</label><div class="checks" id="pP">${d.plans.map((p) => `<label><input type="checkbox" value="${p.id}" checked> ${p.name}</label>`).join("")}</div>
           <label class="small">Diferenciais</label><div class="checks" id="pH">${d.highlights.map((h, i) => `<label><input type="checkbox" value="${i}" ${i < 6 ? "checked" : ""}> ${esc(h)}</label>`).join("")}</div>
           <label class="small">Imagens</label><div class="checks" id="pI">${imgs.map(([k, l]) => `<label><input type="checkbox" value="${k}" checked> ${l}</label>`).join("")}${lz.map((x, i) => `<label><input type="checkbox" value="lz${i}" ${i < 4 ? "checked" : ""}> ${esc(x.name)}</label>`).join("")}</div>
-          <label class="check"><input type="checkbox" id="pV" checked> Incluir vídeo de 15 s</label>
+          <label class="check"><input type="checkbox" id="pV" checked> Incluir vídeo</label>
           <label class="check"><input type="checkbox" id="p3" checked> Incluir acesso à maquete 3D</label>
           <label class="check"><input type="checkbox" id="pK" checked> Incluir bloco “Informações comerciais sob consulta”</label>
           <button class="btn-gold btn-arrow" id="gen" style="margin-top:8px">Gerar apresentação</button>

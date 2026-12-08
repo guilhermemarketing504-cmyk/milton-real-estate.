@@ -261,7 +261,7 @@
     </div></section>
 
     <section class="c-sec c-wine-d" id="s-video"><div class="wrap">
-      <div class="eyebrow reveal">Vídeo · 15 segundos</div>
+      <div class="eyebrow reveal">Vídeo</div>
       <h2 class="h2 reveal" data-d=".08" style="margin:14px 0 26px">Uma nova perspectiva de morar.</h2>
       ${videoHTML(d)}
     </div></section>
@@ -297,7 +297,7 @@
       <div class="video-wrap reveal"><video controls playsinline preload="metadata" poster="${d.video.poster}" src="${d.video.horizontal}"></video></div>
       <div class="video-wrap reveal" data-d=".08"><video controls playsinline preload="metadata" poster="${d.video.posterV}" src="${d.video.vertical}"></video></div>
     </div>
-    <p class="note" style="margin-top:14px;color:rgba(246,242,233,.6)">Vídeo em motion design com as perspectivas oficiais (animação de imagens, não filmagem real). Trilha sonora sintetizada, sem direitos de terceiros. Versões 1920×1080 e 1080×1920 disponíveis na pasta <i>assets/video</i>.</p>`;
+    <p class="note" style="margin-top:14px;color:rgba(246,242,233,.6)">Vídeo em motion design com as perspectivas oficiais (animação de imagens, não filmagem real). Trilha sonora sintetizada, sem direitos de terceiros. Versões horizontal e vertical disponíveis na pasta <i>assets/video</i>.</p>`;
   }
   App.videoHTML = videoHTML;
 

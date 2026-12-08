@@ -53,7 +53,7 @@
   App.route(/^\/e\/([\w-]+)\/video$/, (view, m) => {
     const d = App.dev(m[1]);
     view.innerHTML = `<section class="c333 c-wine-d" style="min-height:100svh;padding:calc(var(--topbar) + 30px) var(--pad) 90px"><div class="wrap" style="padding:0">
-      <div class="eyebrow">Vídeo · 15 segundos</div><h1 class="h2" style="margin:12px 0 24px">Uma nova perspectiva de morar.</h1>${App.videoHTML(d)}</div></section>`;
+      <div class="eyebrow">Vídeo</div><h1 class="h2" style="margin:12px 0 24px">Uma nova perspectiva de morar.</h1>${App.videoHTML(d)}</div></section>`;
     const v = $("video", view); if (v && P.isOn()) { v.muted = true; v.play().catch(() => {}); }
   });
   // rota: encerramento

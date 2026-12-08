@@ -56,8 +56,8 @@ window.RE = {
         model3d: "assets/img/castanheira/maquete-layout-1.jpg"
       },
       video: {
-        horizontal: "assets/video/castanheira-333-15s-horizontal.mp4",
-        vertical: "assets/video/castanheira-333-15s-vertical.mp4",
+        horizontal: "assets/video/castanheira-333-horizontal.mp4",
+        vertical: "assets/video/castanheira-333-vertical.mp4",
         poster: "assets/video/poster-horizontal.jpg", posterV: "assets/video/poster-vertical.jpg"
       },
       nearby: [
