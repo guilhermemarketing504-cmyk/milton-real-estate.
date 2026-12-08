@@ -1,0 +1,1 @@
+{ "name": "milton-real-estate-experience", "version": "0.9.0", "private": true, "scripts": { "start": "node server.js" }, "engines": { "node": ">=18" } }

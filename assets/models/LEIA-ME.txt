@@ -1,0 +1,13 @@
+MODELOS 3D CONCEITUAIS (ILUSTRATIVOS)
+
+Os modelos exibidos na plataforma são gerados por código (Three.js), em:
+  assets/js/scene-apartment.js  -> apartamento Layout 1 (base: planta e perspectiva do book, págs. 18 e 22)
+  assets/js/scene-towers.js     -> torres, edifício garagem e simulação da evolução da obra
+
+Exportações para uso em outros programas (Blender, visualizadores glTF):
+  apartamento-layout-1-conceitual.glb
+  torres-castanheira-333-conceitual.glb
+
+IMPORTANTE: não há arquivos técnicos (DWG, BIM, Revit ou SketchUp). Volumetria, número de
+pavimentos, posição das torres e dimensões são aproximados e NÃO representam o projeto oficial.
+Quando a construtora fornecer arquivos técnicos, os modelos podem ser substituídos por versões fiéis.

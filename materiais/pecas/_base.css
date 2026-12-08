@@ -1,0 +1,17 @@
+/* Base das peças 1080×1350 — edite textos diretamente nos arquivos .html */
+@font-face{font-family:Cormorant;src:url(../../assets/fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:Cormorant;font-style:italic;src:url(../../assets/fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:Manrope;font-weight:500;src:url(../../assets/fonts/manrope-latin-500-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:700;src:url(../../assets/fonts/manrope-latin-700-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Manrope,sans-serif;color:#F6F2E9;background:#43070B;position:relative}
+.serif{font-family:Cormorant,serif;font-weight:500}
+.ey{font:700 17px/1 Manrope;letter-spacing:.32em;text-transform:uppercase;color:#C6AD82}
+.tag{display:inline-block;background:#F6F2E9;color:#6E0D12;font:700 15px/1 Manrope;letter-spacing:.2em;padding:12px 16px;text-transform:uppercase}
+.sign{position:absolute;left:0;right:0;bottom:0;height:150px;background:#17242D;display:flex;align-items:center;gap:22px;padding:0 64px}
+.sign svg{width:44px;height:55px;fill:none;stroke:#C6AD82;stroke-width:2;flex:none}
+.sign b{display:block;font:500 36px/1 Cormorant,serif;color:#F6F2E9}
+.sign span{display:block;margin-top:8px;font:700 14px/1 Manrope;letter-spacing:.24em;color:#C6AD82;text-transform:uppercase}
+.sign .cta{margin-left:auto;background:#C6AD82;color:#17242D;border-radius:999px;padding:18px 26px;font:700 15px/1 Manrope;letter-spacing:.12em;text-transform:uppercase}
+.ill{position:absolute;font:500 13px/1 Manrope;color:rgba(255,255,255,.75)}
